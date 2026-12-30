@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 230">
+  <defs>
+    <linearGradient id="ipodBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c3e6fc"/>
+      <stop offset="48%" stop-color="#98cef2"/>
+      <stop offset="100%" stop-color="#70b2df"/>
+    </linearGradient>
+    <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#354659"/>
+      <stop offset="55%" stop-color="#1d2835"/>
+      <stop offset="100%" stop-color="#131b24"/>
+    </linearGradient>
+  </defs>
+  <!-- Body -->
+  <rect x="16" y="12" width="148" height="206" rx="22" fill="url(#ipodBody)" stroke="#5b96bf" stroke-width="3"/>
+  <!-- Inner specular edge -->
+  <rect x="21" y="17" width="138" height="196" rx="18" fill="none" stroke="#e4f4ff" stroke-width="2" opacity="0.75"/>
+  <!-- Screen -->
+  <rect x="30" y="28" width="120" height="82" rx="9" fill="url(#scr)" stroke="#4c7fa5" stroke-width="2"/>
+  <!-- Screen diagonal sheen -->
+  <path d="M32 30 L122 30 L70 108 L32 108 Z" fill="#ffffff" opacity="0.09"/>
+  <!-- Cute minimal UI inside screen -->
+  <rect x="39" y="38" width="38" height="4" rx="2" fill="#9bd2f7" opacity="0.8"/>
+  <rect x="122" y="38" width="18" height="4" rx="2" fill="#ffe58a" opacity="0.9"/>
+  <circle cx="90" cy="69" r="14" fill="#ffe58a" opacity="0.92"/>
+  <path d="M86 63 L97 69 L86 75 Z" fill="#294c73"/>
+  <rect x="42" y="94" width="96" height="4" rx="2" fill="#465b70"/>
+  <rect x="42" y="94" width="54" height="4" rx="2" fill="#9bd2f7"/>
+  <!-- Click wheel -->
+  <circle cx="90" cy="162" r="44" fill="#f3f8fc" stroke="#85b5d8" stroke-width="2"/>
+  <circle cx="90" cy="162" r="16" fill="url(#ipodBody)" stroke="#75add5" stroke-width="2"/>
+  <!-- Wheel symbols -->
+  <text x="90" y="131" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#4f7596">MENU</text>
+  <!-- Prev -->
+  <path d="M56 162 L63 158 L63 166 Z M63 162 L70 158 L70 166 Z" fill="#5e83a4"/>
+  <rect x="54" y="158" width="2" height="8" fill="#5e83a4"/>
+  <!-- Next -->
+  <path d="M124 162 L117 158 L117 166 Z M117 162 L110 158 L110 166 Z" fill="#5e83a4"/>
+  <rect x="124" y="158" width="2" height="8" fill="#5e83a4"/>
+  <!-- Play/Pause -->
+  <path d="M83 190 L90 194 L83 198 Z" fill="#5e83a4"/>
+  <rect x="93" y="190" width="2.2" height="8" fill="#5e83a4"/>
+  <rect x="97" y="190" width="2.2" height="8" fill="#5e83a4"/>
+</svg>
