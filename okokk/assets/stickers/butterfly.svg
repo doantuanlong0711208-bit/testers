@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180">
+  <defs>
+    <radialGradient id="wingTop" cx="35%" cy="55%" r="72%">
+      <stop offset="0%" stop-color="#fff8bf"/>
+      <stop offset="52%" stop-color="#ffe055"/>
+      <stop offset="86%" stop-color="#f7a81b"/>
+      <stop offset="100%" stop-color="#4e2e16"/>
+    </radialGradient>
+    <radialGradient id="wingBot" cx="50%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#fff7ba"/>
+      <stop offset="65%" stop-color="#ffea78"/>
+      <stop offset="100%" stop-color="#e5b832"/>
+    </radialGradient>
+  </defs>
+  <!-- Left upper wing -->
+  <path d="M104 92 C78 44, 34 10, 18 28 C4 44, 18 96, 62 114 C82 122, 98 108, 104 92 Z" fill="url(#wingTop)" stroke="#c78a1e" stroke-width="2"/>
+  <!-- Right upper wing -->
+  <path d="M116 92 C142 44, 186 10, 202 28 C216 44, 202 96, 158 114 C138 122, 122 108, 116 92 Z" fill="url(#wingTop)" stroke="#c78a1e" stroke-width="2"/>
+  <!-- Left lower wing -->
+  <path d="M104 98 C72 104, 34 128, 44 152 C52 172, 92 162, 104 126 Z" fill="url(#wingBot)" stroke="#d19d26" stroke-width="2"/>
+  <!-- Right lower wing -->
+  <path d="M116 98 C148 104, 186 128, 176 152 C168 172, 128 162, 116 126 Z" fill="url(#wingBot)" stroke="#d19d26" stroke-width="2"/>
+  <!-- Delicate veins & dark tips -->
+  <g stroke="#d49c24" stroke-width="1.3" opacity="0.55" fill="none">
+    <path d="M98 92 Q66 64 36 42"/>
+    <path d="M96 96 Q62 84 32 76"/>
+    <path d="M122 92 Q154 64 184 42"/>
+    <path d="M124 96 Q158 84 188 76"/>
+    <path d="M100 108 Q74 128 60 148"/>
+    <path d="M120 108 Q146 128 160 148"/>
+  </g>
+  <!-- Wing spots -->
+  <circle cx="52" cy="54" r="4.5" fill="#4f2f17"/>
+  <circle cx="168" cy="54" r="4.5" fill="#4f2f17"/>
+  <!-- Body -->
+  <ellipse cx="110" cy="100" rx="6.5" ry="26" fill="#9c7e47"/>
+  <circle cx="110" cy="74" r="6" fill="#7c5f31"/>
+  <!-- Antennae -->
+  <path d="M107 70 Q94 46 84 42" fill="none" stroke="#6f4d24" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M113 70 Q126 46 136 42" fill="none" stroke="#6f4d24" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="84" cy="42" r="2.5" fill="#6f4d24"/>
+  <circle cx="136" cy="42" r="2.5" fill="#6f4d24"/>
+</svg>
